@@ -1,2 +1,30 @@
-# tndtun-downloads
-Public TnDtun Android and Windows installers. Development repositories are private.
+# Скачать TnDtun
+
+Открытые установщики Android и Windows. Вход в GitHub для скачивания не нужен.
+
+## Android
+
+**0.1.4, сборка 48 · ARM64 · тестовый выпуск**
+
+[Скачать APK](https://github.com/Stepan-Gribov/tndtun-downloads/releases/download/android-v0.1.4-build48/TnDtun-0.1.4-build48-arm64-v8a.apk) · [Что изменилось и SHA-256](https://github.com/Stepan-Gribov/tndtun-downloads/releases/tag/android-v0.1.4-build48)
+
+Исправлены настройки встроенного DNS-туннеля. Обновление сохраняет данные существующего TnDtun. Ветка содержит экспериментальный Telemost. После установки добавьте свою подписку; личные профили и коды в APK не включены.
+
+## Windows
+
+**1.0.0-preview.5 · Windows x64 · предварительный выпуск**
+
+[Скачать ZIP](https://github.com/Stepan-Gribov/tndtun-downloads/releases/download/windows-v1.0.0-preview.5/TnDtun-1.0.0-preview.5-windows-x64.zip) · [Описание и SHA-256](https://github.com/Stepan-Gribov/tndtun-downloads/releases/tag/windows-v1.0.0-preview.5)
+
+Распакуйте архив целиком в отдельную папку, сохранив соседние библиотеки, включая `wintun.dll`. Для создания VPN-интерфейса запускайте приложение с правами администратора. Добавьте свою подписку в приложении.
+
+## Проверка загрузки
+
+Оба файла скачаны без входа в GitHub, контрольные суммы совпадают с исходными опубликованными сборками (3 декабря 2026 года).
+
+| Файл | SHA-256 |
+| --- | --- |
+| Android 48 | `6360573369ee922f96fa38168a3b18a96c941685566121f0f6a4d05128821be9` |
+| Windows preview.5 | `8819f3bcabd73301a34a9c7caff2a0a148d32c806d5e706e060b6517df64f54f` |
+
+Репозиторий предназначен для раздачи приложений. Разработка и техническая документация находятся в закрытых репозиториях владельца. Уведомления и лицензии сторонних компонентов сохраняются внутри пакетов; предоставление соответствующих исходников регулируется их лицензиями.
