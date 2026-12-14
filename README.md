@@ -14,11 +14,11 @@ Android 7+ на ARM64. Telemost требует Android 8+. Предыдущие 
 
 ## Windows
 
-**1.0.0-preview.6 · Windows x64 · предварительный выпуск**
+**1.0.0-preview.7 · Windows x64 · предварительный выпуск**
 
-[Скачать ZIP](https://github.com/Stepan-Gribov/tndtun-downloads/releases/download/windows-v1.0.0-preview.6/TnDtun-1.0.0-preview.6-windows-x64.zip) · [Описание и SHA-256](https://github.com/Stepan-Gribov/tndtun-downloads/releases/tag/windows-v1.0.0-preview.6)
+[Скачать ZIP](https://github.com/Stepan-Gribov/tndtun-downloads/releases/download/windows-v1.0.0-preview.7/TnDtun-1.0.0-preview.7-windows-x64.zip) · [Описание и SHA-256](https://github.com/Stepan-Gribov/tndtun-downloads/releases/tag/windows-v1.0.0-preview.7)
 
-Распакуйте архив целиком в отдельную папку, сохранив соседние библиотеки, включая `wintun.dll`. Для создания VPN-интерфейса запускайте приложение с правами администратора. Добавьте свою подписку в приложении.
+Распакуйте архив целиком в отдельную папку, сохранив соседние библиотеки, включая `wintun.dll`. Для создания VPN-интерфейса запускайте приложение с правами администратора. Откройте вкладку VLESS и обновите существующую подписку или добавьте новую по коду. Свой профиль можно импортировать по ссылке `vless://` или из JSON.
 
 ## Проверка загрузки
 
@@ -27,6 +27,6 @@ Android 7+ на ARM64. Telemost требует Android 8+. Предыдущие 
 | Файл | SHA-256 |
 | --- | --- |
 | Android 70 | `6286a1878bfa5ddd6613b0e4077335eeaeb69078aeb30ff6e589b5d1a272618f` |
-| Windows preview.6 | `eb6cce1e03be6ff740c5d6791f62e627ce8d7a52fb4eec692697998a41d1d3a4` |
+| Windows preview.7 | `30647e5c0a1ac720a36ace0fd8fa300f9a34252c96f29e2cf4be51dfffb42c12` |
 
 Репозиторий предназначен для раздачи приложений. Разработка и техническая документация находятся в закрытых репозиториях владельца. Уведомления и лицензии сторонних компонентов сохраняются внутри пакетов; предоставление соответствующих исходников регулируется их лицензиями.
